@@ -1,0 +1,41 @@
+.movie {
+  display: flex;
+  align-items: center;
+  width: 30rem;
+  gap: 1rem;
+  border: 0.3rem solid black;
+  border-radius: 1.3rem;
+  background-color: lightsteelblue;
+  transition: 0.2s all ease;
+}
+
+.movie:hover {
+  transform: scale(1.05);
+}
+
+.movie > img {
+  height: 12rem;
+  width: 8rem;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+table {
+  height: 5rem;
+  width: 20rem;
+  border: 0.2rem solid mediumblue;
+  border-spacing: 0;
+  border-radius: 1rem;
+  background-color: lightblue;
+  padding: 0 0.5rem 0 0.5rem;
+}
+
+th {
+  border-bottom: 0.2rem solid mediumblue;
+  text-align: center;
+}
+
+td {
+  text-align: center;
+  padding: 0 0.5rem 0 0.5rem;
+}
